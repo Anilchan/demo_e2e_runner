@@ -1,0 +1,10 @@
+[project]
+name = "derms-e2e-runner"
+version = "0.1.0"
+description = "DERMS E2E test runner"
+requires-python = ">=3.12"
+
+dependencies = [
+    "pytest",
+    "pytest-asyncio",
+]
